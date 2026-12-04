@@ -26,7 +26,32 @@ y = A sin(2πft)
 - AC electrical systems
 - Signal processing
 - Power electronics
-- Electrical engineering simulations
+
+- ## Output
+
+![Sine Wave Output](Sine%20wave%20output.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Learning Outcome
 Successfully generated a 50 Hz sine wave using MATLAB and studied the effect of frequency on waveform shape.
