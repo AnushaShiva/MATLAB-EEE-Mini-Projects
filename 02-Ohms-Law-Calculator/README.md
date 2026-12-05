@@ -37,3 +37,6 @@ Through this project, I learned how to implement electrical engineering formulas
 
 ## Author
 EEE Student | MATLAB Mini Projects
+## Output
+
+![Ohms Law Calculator Output](output.png)
