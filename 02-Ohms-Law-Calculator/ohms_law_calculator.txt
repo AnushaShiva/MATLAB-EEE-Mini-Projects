@@ -1,0 +1,42 @@
+clc;
+close;
+clear all;
+fprintf("ohms law calculation\n");
+fprintf("1.calculate voltage\n");
+fprintf("2.calculate current\n");
+fprintf("3.calculate resistance\n");
+fprintf("4.Exit\n");
+choice = input("enter your choice:");
+switch choice
+    case 1
+        I = input('Enter current (A): ');
+        R = input('Enter resistance (Ohms): ');
+        if I>0 && R>0
+            V = I*R;
+            fprintf('Voltage = %g V\n', V);
+        else
+            fprintf('Invalid input!\n');
+        end
+    case 2
+        V = input('Enter voltage(V):');
+        R = input('Enter resistance (Ohms): ');
+        if V>0 && R>0
+            I = V/R;
+            fprintf('current = %g A\n',I);
+        else
+            fprintf('Invalid input!\n');
+        end
+    case 3
+         V = input('Enter voltage(V):');
+         I = input('Enter current (A): ');
+         if I>0 && V>0
+             R = V/I;
+             fprintf('Resistance = %g ohms\n', R);
+         else
+             fprintf('Invalid input!\n');
+         end
+    case 4
+        fprintf('Thank you!\n');
+      otherwise
+        fprintf('Invalid choice!\n');
+end
