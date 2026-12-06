@@ -1,0 +1,27 @@
+clc;
+clear;
+close all;
+
+V = [6 12 18 24];
+
+N1 = 100 * V;
+N2 = 80 * V;
+subplot(2,2,1);
+plot(V,N1,'r-o');
+title('Motor 1');
+grid on;
+
+subplot(2,2,2);
+plot(V,N2,'b-s');
+title('Motor 2');
+grid on;
+
+subplot(2,2,3);
+plot(V,N1+N2,'g-*');
+title('Combined Speed');
+grid on;
+
+subplot(2,2,4);
+plot(V,N1-N2,'m--');
+title('Speed Difference');
+grid on;
